@@ -1,0 +1,27 @@
+# Raw DMARC aggregate reports (may contain sensitive domains/IPs)
+reports/
+*.xml
+*.zip
+*.gz
+
+# Generated analysis outputs
+output/
+*.csv
+
+# Local working guide containing absolute Windows paths / sample report details
+DMARC_ANALYSER_GUIDE.md
+
+# Python cache / environment
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Local config / OS / IDE
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
